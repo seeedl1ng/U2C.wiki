@@ -4,7 +4,7 @@
 1. Скачать сборку: https://github.com/seeedl1ng/U2C/releases
 > Для Prism лаунчера просто перетащите .zip в окно лаунчера (Для установки возможно нужен будет [Zapret](https://github.com/Flowseal/zapret-discord-youtube))
 
-> Для TL/Legacy лаунчеров нужна Legacy версия:
+> Для TL/Legacy лаунчеров нужна Legacy версия сборки:
 >* Уберите все моды из своего лаунчера (если есть)
 >* Экспортируйте ВСЁ из папки minecraft сборки, в папку .minecraft
 >* Запустите версию Forge 1.20.1
