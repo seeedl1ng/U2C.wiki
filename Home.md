@@ -1,1 +1,1 @@
-Welcome to the U2C wiki!
+Привееет! это вики по сборке U2C!
